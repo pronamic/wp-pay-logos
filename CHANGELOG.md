@@ -6,11 +6,13 @@ This projects adheres to [Semantic Versioning](http://semver.org/) and [Keep a C
 
 ## [Unreleased][unreleased]
 
+[unreleased]: https://github.com/pronamic/wp-pay-logos/compare/v2.3.3...HEAD
+
+## [2.3.3] - 2026-12-23
+
 ### Changed
 
 - Updated PayPal logos to the new PayPal branding. ([#19](https://github.com/pronamic/wp-pay-logos/issues/19))
-
-[unreleased]: https://github.com/wp-pay/logos/compare/v2.3.0...HEAD
 
 ## [2.3.2] - 2025-12-01
 
@@ -244,6 +246,7 @@ Full set of changes: [`2.2.1...2.2.2`][2.2.2]
 ## 1.0.0
 - First release.
 
+[2.3.3]: https://github.com/pronamic/wp-pay-logos/compare/v2.3.2...v2.3.3
 [2.3.2]: https://github.com/pronamic/wp-pay-logos/compare/v2.3.1...v2.3.2
 [2.3.1]: https://github.com/pronamic/wp-pay-logos/compare/v2.3.0...v2.3.1
 [2.3.0]: https://github.com/pronamic/wp-pay-logos/compare/v2.2.3...v2.3.0
