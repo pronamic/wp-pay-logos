@@ -13,6 +13,8 @@ This projects adheres to [Semantic Versioning](http://semver.org/) and [Keep a C
 ### Changed
 
 - Updated PayPal logos to the new PayPal branding. ([#19](https://github.com/pronamic/wp-pay-logos/issues/19))
+- Updated Triodos Bank logos to the new visual identity. ([#27](https://github.com/pronamic/wp-pay-logos/issues/27))
+- Replaced the Triodos Bank card background with a plain color, which reduces the file from 2.2 MB to less than 1 kB. ([#25](https://github.com/pronamic/wp-pay-logos/issues/25))
 
 ## [2.3.2] - 2025-12-01
 
