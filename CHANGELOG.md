@@ -6,6 +6,10 @@ This projects adheres to [Semantic Versioning](http://semver.org/) and [Keep a C
 
 ## [Unreleased][unreleased]
 
+### Changed
+
+- Updated PayPal logos to the new PayPal branding. ([#19](https://github.com/pronamic/wp-pay-logos/issues/19))
+
 [unreleased]: https://github.com/wp-pay/logos/compare/v2.3.0...HEAD
 
 ## [2.3.2] - 2025-12-01
