@@ -1,6 +1,6 @@
 {
 	"name": "@wp-pay/logos",
-	"version": "2.3.4",
+	"version": "2.3.5",
 	"description": "Logos for the WordPress payment processing library.",
 	"repository": {
 		"type": "git",

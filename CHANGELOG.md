@@ -6,11 +6,13 @@ This projects adheres to [Semantic Versioning](http://semver.org/) and [Keep a C
 
 ## [Unreleased][unreleased]
 
+[unreleased]: https://github.com/pronamic/wp-pay-logos/compare/v2.3.5...HEAD
+
+## [2.3.5] - 2026-12-23
+
 ### Added
 
 - Added Pay by Bank logos. ([#29](https://github.com/pronamic/wp-pay-logos/issues/29))
-
-[unreleased]: https://github.com/pronamic/wp-pay-logos/compare/v2.3.4...HEAD
 
 ## [2.3.4] - 2026-12-23
 
@@ -257,6 +259,7 @@ Full set of changes: [`2.2.1...2.2.2`][2.2.2]
 ## 1.0.0
 - First release.
 
+[2.3.5]: https://github.com/pronamic/wp-pay-logos/compare/v2.3.4...v2.3.5
 [2.3.4]: https://github.com/pronamic/wp-pay-logos/compare/v2.3.3...v2.3.4
 [2.3.3]: https://github.com/pronamic/wp-pay-logos/compare/v2.3.2...v2.3.3
 [2.3.2]: https://github.com/pronamic/wp-pay-logos/compare/v2.3.1...v2.3.2
