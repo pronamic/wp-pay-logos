@@ -6,6 +6,11 @@ This projects adheres to [Semantic Versioning](http://semver.org/) and [Keep a C
 
 ## [Unreleased][unreleased]
 
+### Changed
+
+- Updated Triodos Bank logos to the new visual identity. ([#27](https://github.com/pronamic/wp-pay-logos/issues/27))
+- Replaced the Triodos Bank card background with a plain color, which reduces the file from 2.2 MB to less than 1 kB. ([#25](https://github.com/pronamic/wp-pay-logos/issues/25))
+
 [unreleased]: https://github.com/pronamic/wp-pay-logos/compare/v2.3.3...HEAD
 
 ## [2.3.3] - 2026-12-23
